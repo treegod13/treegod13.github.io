@@ -9,7 +9,7 @@ redirect_from:
 ---
 
 
-I am currently an Associate Research Professor in the [School of Navigation](http://sn.whut.edu.cn/) at [Wuhan University of Technology (WUT)](https://www.whut.edu.cn/). 
+I am currently an Associate Professor in the [School of Navigation](http://sn.whut.edu.cn/) at [Wuhan University of Technology (WUT)](https://www.whut.edu.cn/). 
 I recieved my Ph.D. in Traffic Information Engineering & Control from WUT in 2020, where I am advised by [Prof. Kezhong Liu](http://sn.whut.edu.cn/contents/68/8819.html) in the Martime Intelligent Transportation System Group. 
 I was a Research Scholar in the Dept. of Computer Science, The University of Texas at Dallas, under Advisor [Prof. Cong Liu](https://personal.utdallas.edu/~cxl137330/) during November 2017 to December 2018.
 From July 2023 to July 2024, I am honored to be a visiting scholar at the School of Computer Science and Engineering, Nanyang Technological University, under the guidance of [Prof. Jun Luo](https://personal.ntu.edu.sg/junluo/).
@@ -137,7 +137,7 @@ Surface Ships: Fine-Tuning, RAG, and Function Calling in a Mid-Size Model**, *In
 
 # Books
 
-* [<font color="#dd0000">教材</font>] 刘克中，**陈默子**，张胜凯，肖雪豆，**室内定位技术**, *武汉大学出版社*, 2026[[PDF](https://treegod13.github.io/files/室内定位技术-202604-陈默子.pdf)]
+* [<font color="#dd0000">教材</font>] 刘克中，**陈默子**，张胜凯，肖雪豆，**室内定位技术（第一版）**, *武汉大学出版社*, ISBN: 978-7-307-25951-5, 2026[[封面](https://treegod13.github.io/files/教材1.jpg)]
 
 * [<font color="#dd0000">专著</font>] 刘克中, **陈默子**, 曾旭明, 王克浩，**船舶舱室环境定位与感知技术**, *科学出版社*, ISBN: 978-7-03-0727305, 2022[[封面](https://treegod13.github.io/files/专著1.jpg)]
 
